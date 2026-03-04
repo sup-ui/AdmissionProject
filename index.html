@@ -1,0 +1,129 @@
+<!Design and develop a responsive college admission webpage for MIT College using Bootstrap 5. The webpage should include a full-width header section with the college name and admission announcement. Create an "About Admission" section using the Bootstrap grid system with text on one side and an image on the other. Add a "Courses Offered" section displaying at least four courses using Bootstrap cards arranged in a responsive grid layout. Include a styled admission form using Bootstrap form components and buttons. Demonstrate the Bootstrap grid system using different column classes such as col, col-sm-4, and col-sm-8. Finally, add a responsive footer using Bootstrap utility classes. Ensure proper use of containers, rows, columns, buttons, background utilities, spacing utilities, and responsive design principles.!>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MIT College | Admission 2026</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body>
+<div class="container-fluid bg-primary text-white text-center py-5">
+    <h1 class="display-4 fw-bold">MIT College</h1>
+    <p class="lead">Admissions Open 2026</p>
+</div>
+<div class="container my-5">
+    <div class="row align-items-center">
+        <div class="col-md-6 mb-4">
+            <h2 class="fw-bold">About Admission</h2>
+            <p class="mt-3">
+    MIT College is a premier institution committed to academic excellence and innovation. 
+    Established with a vision to nurture future leaders, the college offers industry-oriented 
+    programs in Engineering, Computer Science, Business Management, and Digital Media. 
+    Our modern campus features smart classrooms, advanced laboratories, a fully equipped 
+    digital library, and dedicated research centers to enhance practical learning. 
+    With experienced faculty, strong industry collaborations, internship opportunities, 
+    and excellent placement support, MIT College ensures students are prepared for 
+    real-world challenges and global career success.
+</p>
+            <button class="btn btn-outline-primary mt-2">Read More</button>
+        </div>
+        <div class="col-md-6">
+           <img src="https://images.pexels.com/photos/207684/pexels-photo-207684.jpeg"
+            width="600"
+            height="400"
+            class="img-fluid rounded shadow"
+            alt="College Campus">
+        </div>
+    </div>
+</div>
+<div class="container my-5">
+    <h2 class="text-center fw-bold mb-4">Courses Offered</h2>
+    <div class="row">
+        <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+            <div class="card h-100 shadow">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Computer Science</h5>
+                    <p class="card-text">AI, ML and Full Stack Development</p>
+                    <button class="btn btn-primary">Apply Now</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+            <div class="card h-100 shadow">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Business Management</h5>
+                    <p class="card-text">Finance and Marketing Specialization</p>
+                    <button class="btn btn-primary">Apply Now</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+            <div class="card h-100 shadow">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Mechanical Engineering</h5>
+                    <p class="card-text">Robotics and Automation Systems</p>
+                    <button class="btn btn-primary">Apply Now</button>
+                </div>
+            </div>
+        </div>
+        <div class="col-sm-6 col-md-4 col-lg-3 mb-4">
+            <div class="card h-100 shadow">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Digital Media</h5>
+                    <p class="card-text">Animation and Creative Design</p>
+                    <button class="btn btn-primary">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container my-5">
+    <h2 class="text-center fw-bold mb-4">Admission Form</h2>
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+            <form class="shadow p-4 rounded bg-light">
+                <div class="mb-3">
+                    <label class="form-label">Name</label>
+                    <input type="text" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Phone</label>
+                    <input type="tel" class="form-control">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Select Course</label>
+                    <select class="form-select">
+                        <option>Computer Science</option>
+                        <option>Business Management</option>
+                        <option>Mechanical Engineering</option>
+                        <option>Digital Media</option>
+                    </select>
+                </div>
+                <button class="btn btn-success w-100">Submit Application</button>
+            </form>
+        </div>
+    </div>
+</div>
+<div class="container my-5">
+    <h2 class="text-center fw-bold mb-4">Grid Demonstration</h2>
+    <div class="row text-center mb-4">
+        <div class="col bg-info text-white p-4 border">col</div>
+        <div class="col bg-warning p-4 border">col</div>
+        <div class="col bg-success text-white p-4 border">col</div>
+    </div>
+    <div class="row text-center">
+        <div class="col-sm-4 bg-danger text-white p-4 border">col-sm-4</div>
+        <div class="col-sm-8 bg-dark text-white p-4 border">col-sm-8</div>
+    </div>
+</div>
+<div class="container-fluid bg-dark text-white text-center py-3">
+    © 2026 MIT College | All Rights Reserved
+</div>
+<script src="bootstrap.bundle.min.js"></script>
+</body>
+</html>
